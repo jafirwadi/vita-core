@@ -85,9 +85,8 @@ export function SiteFooter() {
             </ul>
           </nav>
         </div>
-        <div className="relative mt-12 flex flex-col gap-3 border-t border-primary/10 pt-6 text-[13px] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} VitaCore. A healthcare website design concept.</p>
-          <p>Not a real clinic; not medical advice.</p>
+        <div className="relative mt-12 border-t border-primary/10 pt-6 text-[13px] text-muted-foreground">
+          <p>© 2026 VitaCore. A healthcare website</p>
         </div>
       </Reveal>
     </footer>
